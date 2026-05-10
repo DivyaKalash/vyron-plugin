@@ -1,0 +1,12 @@
+{
+  "plugins": {
+    "dev-platform": {
+      "name": "vyron",
+      "description": "Polyglot dev platform skills, agents, and hooks",
+      "source": {
+        "type": "github",
+        "repo": "emitrix-io/vyron"
+      }
+    }
+  }
+}
